@@ -21,12 +21,4 @@ Software that works under unreliable conditions. Agents at CoPlane by day; befor
 - [Norns Elixir SDK, v0.1](https://mackeracher.com/posts/norns-elixir-sdk-v0.1/)
 <!-- BLOG-POST-LIST:END -->
 
-<details>
-<summary>Where I am</summary>
-
-```geojson
-{"type":"Feature","properties":{},"geometry":{"type":"Point","coordinates":[-123.37,49.38]}}
-```
-</details>
-
 [mackeracher.com](https://mackeracher.com) · [X](https://x.com/amackera) · [LinkedIn](https://linkedin.com/in/amackera)
